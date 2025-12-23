@@ -1,0 +1,256 @@
+/* Base Styles */
+body {
+    background-color: #1E90FF; /* Set background to blue */
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: white;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: space-between; /* Ensure content and footer are spaced */
+    height: 100%; /* Ensure full height */
+}
+
+/* Other styles remain the same... */
+
+
+/* Image Styling */
+img {
+    width: 400px; /* Default size for all images */
+    height: auto;
+}
+
+/* Effect and Risk Image Styling */
+#effect-risk-img {
+    width: 100%;         /* Stretch image to fill available width */
+    height: 600px;       /* Increase height for bigger image */
+    object-fit: cover;   /* Make sure the image covers the area without distortion */
+}
+
+/* Heading Styles */
+h1, h2, h3 {
+    color: #a3cdf7;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2.5em;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+h3 {
+    font-size: 1.5em;
+    font-style: italic;
+}
+
+/* Paragraph and Link Styling */
+p {
+    line-height: 1.5;
+    margin-bottom: 1em;
+    color: white;
+    text-align: left;
+    text-decoration: none; /* Removes underline from all paragraphs */
+}
+
+a {
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff4500;
+    text-decoration: underline;
+}
+
+/* Button Styling */
+button {
+    background-color: #008CBA;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 15px 32px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border-radius: 8px; /* Add rounded corners */
+}
+
+button:hover {
+    background-color: #005f6b;
+}
+
+/* Theme Toggling Button Styling */
+#theme-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 32px; /* Increase padding for bigger button */
+    font-size: 18px;    /* Increase font size */
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#theme-button:hover {
+    background-color: #45a049;
+}
+
+/* Header Styling */
+.header-container {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center items horizontally */
+    background-color: #374951;
+    padding: 20px;
+    text-align: center; /* Center text within the container */
+}
+
+.header-title { /* New class for title */
+    color: #fff;
+    font-size: 2.5em; /* Make it larger */
+    text-transform: uppercase;
+}
+
+/* Image Styling */
+#header-img {
+    width: 200px; /* Maintain width */
+    max-width: 100%; /* Responsive */
+    height: auto;
+    margin: 20px auto; /* Center image */
+}
+
+/* Main Content Section */
+main {
+    flex-grow: 1; /* Main content takes remaining space */
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: auto; /* Push the footer to the bottom */
+    width: 100%;
+}
+
+/* Navbar */
+.navbar ul {
+    list-style: none;
+    overflow: hidden;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px 0;
+    background-color: #374951;
+    text-align: center; /* Center navbar items */
+}
+
+.navbar ul li {
+    display: inline; /* Keep inline for horizontal list */
+    margin-right: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    padding: 10px 15px;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+.dark-mode h1, .dark-mode h2, .dark-mode h3 {
+    color: #a3cdf7;
+}
+
+.dark-mode .navbar ul li a, .dark-mode .header-button {
+    color: #e0f7fa;
+}
+
+.dark-mode .footer {
+    background-color: #222;
+    color: #e0e0e0;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;  /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black */
+    justify-content: center;
+    align-items: center;
+    visibility: hidden; /* Prevent visibility until triggered */
+    opacity: 0;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 500px;
+    width: 80%;
+}
+
+/* Error Class for Form */
+input.error {
+    border: 2px solid red;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul li {
+        margin-bottom: 10px;
+    }
+
+    /* Adjust button padding for mobile view */
+    #theme-button {
+        padding: 12px 25px; /* Slightly smaller button on mobile */
+    }
+
+    button {
+        padding: 12px 25px; /* Slightly smaller button on mobile */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  

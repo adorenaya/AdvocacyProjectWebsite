@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resources and support for young parents navigating the challenges of teen pregnancy.">
+    <title>Knowledge is Power: Navigating Parenthood</title>
+    <link rel="icon" href="https://cdn-icons-png.freepik.com/512/5310/5310026.png">
+    <link href="reset.css" rel="stylesheet" type="text/css" />
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <button id="reduce-motion-button" aria-label="Reduce motion for accessibility">Reduce Motion</button>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="theme-button" aria-label="Toggle Dark Mode">Toggle Dark Mode</button></li>
+        </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header-container">
+        <div class="header-item">
+            <img id="header-img" src="img/effects-teen-pregnancy.gif" alt="Young parents supporting each other" />
+            <h1>Knowledge is Power: Navigating Parenthood</h1>
+            <h3>Breaking barriers and offering support for young parents.</h3>
+            <div id="button-container">
+                <button class="header-button" type="button">Resources for Young Parents</button>
+                <button class="header-button" type="button">Personal Anecdotes</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Flexbox Layout -->
+    <div class="container">
+        <section class="item fade-in">
+            <h2>Educational Resources</h2>
+            <p>Learn about resources available to young parents, including educational materials, counseling services, and community support groups.</p>
+        </section>
+        <section class="item fade-in">
+            <h2>Financial Guidance</h2>
+            <p>Find tips and tools to manage finances effectively, providing a stable foundation for you and your child’s future.</p>
+        </section>
+        <section class="item fade-in">
+            <h2>Healthcare Access</h2>
+            <p>Discover accessible healthcare services that cater to young parents, offering support for both physical and mental health.</p>
+        </section>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="fade-in">
+        <img src="img/Prego_woman.jpg" alt="Image Description" id="about-image">
+        <h2>About My Topic</h2>
+        <p>Teen pregnancy is a global issue that affects millions of young women and their families. It often results in life-changing consequences, impacting education, career prospects, and emotional well-being. Young parents frequently face challenges like financial instability and societal stigma, which can make parenting even more difficult.</p>
+        <p>In many countries, including the United States, teen pregnancy rates have declined over recent decades. However, the issue persists in underserved communities, where access to education, contraception, and healthcare is limited.</p>
+        <p>Understanding the long-term effects of teen pregnancy is critical to providing better support systems. Offering educational resources and emotional guidance can empower young people to make informed decisions and thrive despite the challenges they face.</p>
+    </section>
+
+    <!-- Petition Section -->
+    <section class="petition fade-in" id="petition">
+        <h2>Sign Our Petition 📢</h2>
+        <p id="counter" class="fade-in">3 people have signed this petition and support this cause.</p>
+
+        <div class="petition-container">
+            <div class="petition-para">
+                <p>Imagine a world where every young parent feels embraced by their community, where support and resources are readily available, and where they can thrive despite the challenges they face. Picture a future where our society recognizes the strength and potential of teen parents, providing them with the tools to succeed. Let's come together to make this dream a reality.</p>
+            </div>
+            <div class="signatures">
+                <p>🖊️ Jordan from Atlanta supports this.</p>
+                <p>🖊️ Mia from Los Angeles supports this.</p>
+                <p>🖊️ Alex from Chicago supports this.</p>
+            </div>
+        </div>
+
+        <!-- Petition Form -->
+        <form id="sign-petition" title="Sign the petition" onsubmit="return false;">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        
+            <label for="hometown">Hometown:</label>
+            <input type="text" id="hometown" name="hometown" required>
+        
+            <label for="email">Email (Optional):</label>
+            <input type="email" id="email" name="email" placeholder="Optional">
+        
+            <button type="submit" id="sign-now-button">Sign Now</button>
+        </form>
+    </section>
+
+    <!-- Embedded YouTube Video -->
+    <section class="video-container fade-in">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/YYBGBHe8o0e" title="YouTube video on teen pregnancy" allowfullscreen></iframe>
+    </section>
+
+    <!-- Recent News Section -->
+    <section id="recent-news" class="fade-in">
+        <h2>Recent News</h2>
+        <a href="https://opa.hhs.gov/adolescent-health/reproductive-health-and-teen-pregnancy/trends-teen-pregnancy-and-childbearing" target="_blank">
+            <article>
+                <h3>Trends in Teen Pregnancy and Childbearing</h3>
+                <p>This article discusses the latest trends in teen pregnancy and childbearing.</p>
+            </article>
+        </a>
+        <a href="https://www.nytimes.com/2022/07/18/health/young-girls-pregnancy-childbirth.html" target="_blank">
+            <article>
+                <h3>Young Girls Face Greater Risks in Pregnancy and Childbirth</h3>
+                <p>This article explores the heightened risks that young girls face during pregnancy and childbirth.</p>
+            </article>
+        </a>
+        <a href="https://www.youngunitedparents.org/resources-for-young-parents" target="_blank">
+            <article>
+                <h3>Resources for Young Parents</h3>
+                <p>This page provides valuable resources and support options for young parents.</p>
+            </article>
+        </a>
+    </section>
+
+    <!-- Thank You Modal -->
+    <div id="thanks-modal" style="display: none;">
+        <div id="thanks-modal-content">
+            <p>Thank you for signing!</p>
+        </div>
+        <button id="close-modal-button">Close</button>
+    </div>
+
+    <script>
+        // Dark Mode Toggle
+        const themeButton = document.getElementById("theme-button");
+        themeButton.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+        });
+
+        // Reduce Motion Button
+        const reduceMotionButton = document.getElementById("reduce-motion-button");
+        reduceMotionButton.addEventListener("click", () => {
+            document.body.classList.toggle("reduce-motion");
+        });
+
+        // Check user preference for reduced motion
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            document.body.classList.add("reduce-motion");
+        }
+
+        // Petition Counter Increment
+        let counter = 3; // Initial number of people signed
+        const counterElement = document.getElementById("counter");
+
+        const signNowButton = document.getElementById("sign-now-button");
+        signNowButton.addEventListener("click", () => {
+            counter++;
+            counterElement.textContent = `${counter} people have signed this petition and support this cause.`;
+
+            // Show the thank-you modal
+            document.getElementById("thanks-modal").style.display = "block";
+        });
+
+        // Close Modal Button
+        const closeModalButton = document.getElementById("close-modal-button");
+        closeModalButton.addEventListener("click", () => {
+            document.getElementById("thanks-modal").style.display = "none";
+        });
+    </script>
+
+    <style>
+        /* Dark Mode */
+        .dark-mode {
+            background-color: #121212;
+            color: white;
+        }
+
+        /* Reduce Motion */
+        .reduce-motion {
+            animation: none !important;
+            transition: none !important;
+        }
+    </style>
+</body>
+
+</html>
+
+
+
+
